@@ -164,7 +164,7 @@ def shell(title, description, path, body, image="attractions", crumbs=(), articl
 {site_header()}
 {body}
 <footer><div class="wrap foot"><div><a class="foot-logo" href="/"><img class="foot-logo-img" src="/favicon.svg" alt="HelloNewYork.org" width="28" height="28">HelloNewYork<span class="org-suffix">.org</span></a><p>你好，纽约 · 免费公益生活指南 · 无需注册。</p></div>
-<div class="footer-right"><a href="/news/">纽约资讯</a><a href="/topics/">纽约实用指南</a><a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA.com ↗</a><span>© <span id="year">2026</span> HelloNewYork.org</span></div></div>
+<div class="footer-right"><a href="https://domains.openaa.com/hellonewyork.html" target="_blank" rel="noopener">了解域名</a><a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA</a><a href="https://go.openaa.com/" target="_blank" rel="noopener">Go.OpenAA</a><span>© <span id="year">2026</span> HelloNewYork.org</span></div></div>
 <div class="wrap disclaimer">本站是独立的免费公益生活信息导航项目。办事要求、价格和开放时间以相关机构或服务方公布的信息为准。</div></footer>
 <script src="/script.js?v=20261115" defer></script>{script}
 </body></html>
