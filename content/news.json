@@ -1,6 +1,24 @@
 [
   {
     "date": "2026-12-03",
+    "image": "https://img.openaa.com/img/news/gilgo-beach-asian-doe-dna.webp",
+    "image_alt": "长岛吉尔戈海滩边的 Ocean Parkway",
+    "slug": "gilgo-beach-asian-doe-dna",
+    "summary": "吉尔戈海滩 11 名死者中唯一未确认身份的华人男子：检方三次走进华埠、法拉盛、八大道采集 DNA，以基因家谱为他寻亲。",
+    "title": "十五年了，他还没有名字——检方三次走进华社，为吉尔戈海滩的「亚裔无名死者」寻亲",
+    "url": "https://openaa.com/news/gilgo-beach-asian-doe-dna"
+  },
+  {
+    "date": "2026-12-03",
+    "image": "https://img.openaa.com/img/news/nyc-free-after-school.webp",
+    "image_alt": "日落公园 Pershing 中学（I.S. 220）校舍",
+    "slug": "nyc-free-after-school-compass-beacon",
+    "summary": "纽约免费课后班攻略：COMPASS、Beacon 怎么报，华策会在日落公园就有一个点，要什么文件、暑假项目什么时候申请，一篇讲清。",
+    "title": "孩子三点放学、你六点下班：纽约这些课后班免费，华策会在日落公园就有一个",
+    "url": "https://openaa.com/news/nyc-free-after-school-compass-beacon"
+  },
+  {
+    "date": "2026-12-03",
     "image": "https://img.openaa.com/img/news/brooklyn-chef-liang-subway-attack.webp",
     "image_alt": "事发地布鲁克林汉密尔顿堡公园道地铁站",
     "points": [
