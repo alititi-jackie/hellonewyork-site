@@ -44,7 +44,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
 /* Scrollspy: light up the header nav item for the section in view (homepage). */
 (function () {
-  var links = Array.prototype.slice.call(document.querySelectorAll('.topbar nav a, .mobile-nav a'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.topbar .main-nav a, .mobile-nav a'));
   if (!links.length) return;
   var tracked = [];
   function bind(el, pick) {
@@ -80,41 +80,41 @@ document.getElementById('year').textContent = new Date().getFullYear();
   tracked.forEach(function (t) { observer.observe(t.el); });
 })();
 
-/* Share button: native share sheet where available, otherwise copy the link. */
-(function () {
-  var btn = document.querySelector('.share-btn');
-  if (!btn) return;
-  function tip(msg) {
-    var t = document.createElement('div');
-    t.className = 'share-tip';
-    t.textContent = msg;
-    document.body.appendChild(t);
-    setTimeout(function () { t.classList.add('show'); }, 10);
-    setTimeout(function () {
-      t.classList.remove('show');
-      setTimeout(function () { t.remove(); }, 300);
-    }, 1800);
+
+/* OpenAA UI 0.17.0 shared actions and toast. */
+/* Shared behavior; callers retain their own presentation.
+   Merge into window.OpenAAUI, never replace or freeze it: sibling
+   scripts (e.g. toast.js) register their own members on the same
+   object, in any load order. */
+window.OpenAAUI = Object.assign(window.OpenAAUI || {}, {
+  bindMenu(button, menu, beforeToggle = () => {}) {
+    const close = () => { menu.hidden = true; button.setAttribute('aria-expanded','false'); };
+    button.addEventListener('click', e => { e.stopPropagation(); const open = menu.hidden; beforeToggle(); menu.hidden = !open; button.setAttribute('aria-expanded', String(open)); });
+    menu.addEventListener('click', e => e.stopPropagation());
+    document.addEventListener('click', close);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+    return close;
+  },
+  async copyText(value) {
+    if (navigator.clipboard && window.isSecureContext) { try { await navigator.clipboard.writeText(value); return true; } catch (_) {} }
+    const ta = document.createElement('textarea'); ta.value = value; ta.setAttribute('readonly',''); ta.style.position = 'fixed'; ta.style.top = '-9999px'; document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (_) {} ta.remove(); return ok;
+  },
+  async share(data, notify) {
+    if (navigator.share) { try { await navigator.share(data); return; } catch (e) { if (e && e.name === 'AbortError') return; } }
+    notify(await this.copyText(data.url));
   }
-  function copyUrl(url) {
-    function done() { tip('链接已复制'); }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(url).then(done, function () { tip('复制失败，请长按地址栏复制'); });
-      return;
-    }
-    var ta = document.createElement('textarea');
-    ta.value = url;
-    ta.style.position = 'fixed';
-    ta.style.opacity = '0';
-    document.body.appendChild(ta);
-    ta.select();
-    try { document.execCommand('copy'); done(); } catch (e) { tip('复制失败，请长按地址栏复制'); }
-    ta.remove();
-  }
-  btn.addEventListener('click', function () {
-    if (navigator.share) {
-      navigator.share({ title: document.title, url: location.href }).catch(function () {});
-    } else {
-      copyUrl(location.href);
-    }
-  });
+});
+
+(()=>{if(window.__oaToast)return;window.__oaToast=true;
+window.OpenAAUI=window.OpenAAUI||{};
+let el=null,timer=0;
+function ensure(){if(el)return el;el=document.createElement("div");el.className="oa-toast";el.setAttribute("role","status");el.setAttribute("aria-live","polite");document.body.append(el);return el}
+window.OpenAAUI.toast=function(message,ms){const t=ensure();t.textContent=String(message||"");requestAnimationFrame(()=>t.classList.add("oa-toast-show"));if(timer)clearTimeout(timer);timer=setTimeout(()=>{t.classList.remove("oa-toast-show")},ms||2500)};
+})();
+(function(){
+  var button=document.querySelector('[data-sites-btn]');
+  var menu=document.getElementById('sitesMenu');
+  if(button && menu){var close=window.OpenAAUI.bindMenu(button,menu);menu.addEventListener('click',function(e){if(e.target.closest('a'))close();});}
+  var share=document.querySelector('[data-share]');
+  if(share)share.addEventListener('click',function(){window.OpenAAUI.share({title:document.title,url:location.href},function(ok){window.OpenAAUI.toast(ok?'链接已复制':'复制失败，请手动复制网址');});});
 })();
