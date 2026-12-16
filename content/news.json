@@ -1,270 +1,279 @@
 [
-  {
-    "date": "2026-12-08",
-    "image": "https://img.openaa.com/img/news/nyc-basement-legalization.webp",
-    "image_alt": "纽约皇后区一栋两家庭住宅，底层是常见的地下室层",
-    "slug": "nyc-basement-apartment-legalization",
-    "summary": "纽约的地下室公寓第一次有了转正的路：2024 年 4 月 20 日前已存在的单位可申请临时居住授权，按阶段补齐报警、供暖和逃生出口；租客改造期间不用搬。房东和租客各要做什么，OpenAA 原文讲清楚了。",
-    "title": "纽约地下室公寓终于能“转正”了：房东和租客都该看懂的新规",
-    "url": "https://openaa.com/news/nyc-basement-apartment-legalization"
+ {
+  "date": "2026-12-16",
+  "image": "https://img.openaa.com/img/news/doordash-settlement-payment-december-2026.webp",
+  "image_alt": "DoorDash 送餐员骑车送餐",
+  "slug": "doordashsettlementpaymentdecember2026",
+  "summary": "在纽约跑过 DoorDash 的留意：1.315 亿美元和解第一轮付款 12 月 18 日（周五）或之前发出，不用申请、按工资记录算好；还没选收款方式的，支票 2027 年初寄到记录里的旧地址，搬过家的这周快选电子收款。金额怎么算、没收到找谁，OpenAA 原文讲清楚了。",
+  "title": "DoorDash 送餐员赔偿本周五前到账，没选收款方式的支票寄旧地址",
+  "url": "https://openaa.com/news/doordashsettlementpaymentdecember2026"
+ },
+ {
+  "date": "2026-12-08",
+  "image": "https://img.openaa.com/img/news/nyc-basement-legalization.webp",
+  "image_alt": "纽约皇后区一栋两家庭住宅，底层是常见的地下室层",
+  "slug": "nyc-basement-apartment-legalization",
+  "summary": "纽约的地下室公寓第一次有了转正的路：2024 年 4 月 20 日前已存在的单位可申请临时居住授权，按阶段补齐报警、供暖和逃生出口；租客改造期间不用搬。房东和租客各要做什么，OpenAA 原文讲清楚了。",
+  "title": "纽约地下室公寓终于能“转正”了：房东和租客都该看懂的新规",
+  "url": "https://openaa.com/news/nyc-basement-apartment-legalization"
+ },
+ {
+  "date": "2026-12-05",
+  "image": "https://img.openaa.com/img/news/march-for-liang-jiecai.webp",
+  "image_alt": "为梁杰才举行的跨桥游行海报：下一个受害者会是谁",
+  "slug": "march-for-liang-jiecai",
+  "summary": "恩平厨师梁杰才12月4日在医院去世，家人捐献了他的器官。今天下午1点，社区在卡德曼广场集结，跨过布鲁克林大桥到市政厅公园为他讨说法；布鲁克林和法拉盛都安排了免费巴士接送。",
+  "title": "梁杰才走了：今天下午1点，我们一起过桥——下一个受害者会是谁",
+  "url": "https://openaa.com/news/march-for-liang-jiecai"
+ },
+ {
+  "date": "2026-12-04",
+  "image": "https://img.openaa.com/img/news/levittown-mother-daughter-deaths.webp",
+  "image_alt": "长岛莱维敦住宅区航拍",
+  "slug": "levittown-mother-daughter-deaths",
+  "summary": "长岛莱维敦一对华裔母女感恩节次日被发现死于家中，10 岁的女儿就读当地小学；警方尚未公布死因、未对死亡性质定论，呼吁知情者提供线索。",
+  "title": "感恩节次日，长岛一对华裔母女被发现死于家中，死因仍待查",
+  "url": "https://openaa.com/news/levittown-mother-daughter-deaths"
+ },
+ {
+  "date": "2026-12-03",
+  "image": "https://img.openaa.com/img/news/gilgo-beach-asian-doe-dna.webp",
+  "image_alt": "长岛吉尔戈海滩边的 Ocean Parkway",
+  "slug": "gilgo-beach-asian-doe-dna",
+  "summary": "吉尔戈海滩 11 名死者中唯一未确认身份的华人男子：检方三次走进华埠、法拉盛、八大道采集 DNA，以基因家谱为他寻亲。",
+  "title": "十五年了，他还没有名字——检方三次走进华社，为吉尔戈海滩的「亚裔无名死者」寻亲",
+  "url": "https://openaa.com/news/gilgo-beach-asian-doe-dna"
+ },
+ {
+  "date": "2026-12-03",
+  "image": "https://img.openaa.com/img/news/nyc-free-after-school.webp",
+  "image_alt": "日落公园 Pershing 中学（I.S. 220）校舍",
+  "slug": "nyc-free-after-school-compass-beacon",
+  "summary": "纽约免费课后班攻略：COMPASS、Beacon 怎么报，华策会在日落公园就有一个点，要什么文件、暑假项目什么时候申请，一篇讲清。",
+  "title": "孩子三点放学、你六点下班：纽约这些课后班免费，华策会在日落公园就有一个",
+  "url": "https://openaa.com/news/nyc-free-after-school-compass-beacon"
+ },
+ {
+  "date": "2026-12-03",
+  "image": "https://img.openaa.com/img/news/brooklyn-chef-liang-subway-attack.webp",
+  "image_alt": "事发地布鲁克林汉密尔顿堡公园道地铁站",
+  "points": [
+   "检方称他很可能被宣布脑死亡，截至发稿医院尚未正式宣布",
+   "12岁、17岁少年与16岁少女先后被捕，均被控谋杀未遂；市议员要求按仇恨犯罪调查，警方尚未定性",
+   "家属募款已超过50万美元；12月5日下午1点社区在卡德曼广场集会"
+  ],
+  "slug": "brooklyn-chef-liang-subway-attack",
+  "summary": "11月25日晚，42岁的恩平厨师梁杰才下班坐D线回家，在布鲁克林遭一群青少年围殴，颅骨骨折、瘫痪，生命垂危——他原定12月3日回国探亲，机票早就买好了。三名青少年先后被捕、均被控谋杀未遂，市议员要求按仇恨犯罪调查；社区周六集会，家属募款方式见原文。",
+  "title": "他买好了今天回国的机票——恩平厨师梁杰才在纽约地铁遇袭，生命垂危",
+  "url": "https://openaa.com/news/brooklyn-chef-liang-subway-attack"
+ },
+ {
+  "date": "2026-11-27",
+  "image": "https://img.openaa.com/img/news/macys-parade-moved-to-saturday.webp",
+  "image_alt": "梅西游行前夜，工作人员为巨型气球充气",
+  "points": [
+   "第 100 届梅西游行改到周六 11 月 28 日早上 8:30，NBC、Peacock 直播，下午 2 点重播",
+   "现场看建议早上 6 点到中央公园西道占位，先驱广场是转播区不要去挤",
+   "散场顺路逛市集：布莱恩特公园到晚上 8 点、联合广场到 9 点、中央车站室内市集到 7 点"
+  ],
+  "slug": "macys-parade-moved-to-saturday",
+  "summary": "第 100 届梅西感恩节大游行因东北风暴推迟到周六 11 月 28 日早上 8:30——这场办了一百年的游行，第一次因为天气改期。电视和现场怎么看、下午几点有重播，加上周六三大假日市集的营业时间，一篇看完。",
+  "title": "梅西大游行百年头一回躲风暴，改到这周六早上",
+  "url": "https://openaa.com/news/macys-parade-moved-to-saturday"
+ },
+ {
+  "date": "2026-11-26",
+  "image": "https://img.openaa.com/img/news/thanksgiving-thank-you-letter.webp",
+  "image_alt": "华人家庭在感恩节餐桌前手牵手感恩",
+  "points": [
+   "谢谢每一位在 OpenAA 找工作、发招聘、贴房源、分享生活经验的用户",
+   "这一年 OpenAA 上线了新闻，做了 DMV 中文题库、生活工具和每日英语",
+   "招聘、房屋、二手、本地服务这四件事，接下来一件一件做扎实"
+  ],
+  "slug": "thanksgiving-thank-you-letter",
+  "summary": "感恩节这天，OpenAA 写了一封信给每一位用户：谢谢你发出的每一条招聘、房源和分享。这个平台没有什么高深的东西，就是靠大家一条一条把信息发出来，才慢慢有了今天的样子。",
+  "title": "感恩节，OpenAA 想对你说声谢谢",
+  "url": "https://openaa.com/news/thanksgiving-thank-you-letter"
+ },
+ {
+  "date": "2026-11-26",
+  "image": "https://img.openaa.com/img/news/snap-work-requirements-ny.webp",
+  "image_alt": "社会服务局工作人员向申请人发放 EBT 卡",
+  "points": [
+   "年龄上限从 54 岁抬到 64 岁，家里孩子门槛从 18 岁降到 14 岁，退伍军人等自动豁免取消",
+   "每月工作、培训或义工满 80 小时才达标，不达标三年里只能领三个月",
+   "今年 10 月新周期刚开始，10 到 12 月不达标的人明年 1 月停发",
+   "豁免要自己向办公室报告；停发后做满一个月 80 小时可以恢复"
+  ],
+  "slug": "snap-work-requirements-ny",
+  "summary": "纽约领粮食券的规则今年悄悄变了：年龄上限抬到 64 岁，孩子门槛降到 14 岁，退伍军人等自动豁免取消。每月做不满 80 小时，三年里只能领三个月——10 月新周期刚开始，年底前不达标的人明年 1 月就会停发。谁受影响、怎么达标、豁免怎么报，OpenAA 整理了一篇完整的。",
+  "title": "粮食券新规已在执行：64岁以下每月做不满80小时，只能领三个月",
+  "url": "https://openaa.com/news/snap-work-requirements-ny"
+ },
+ {
+  "date": "2026-11-23",
+  "image": "https://img.openaa.com/img/news/thanksgiving-week-nyc-guide.webp",
+  "image_alt": "梅西感恩节游行上的雪宝大气球飘过曼哈顿街头，街道两旁挤满围观人群",
+  "points": [
+   "领事馆证件大厅周四、周五暂停办公，连周末共 4 天办不了护照和签证，下周一才恢复",
+   "DMV、法院、邮局周四关门；周五陆续恢复，开门时间各处不一，先查再去",
+   "周四不收垃圾、扫街暂停、咪表免费；周五扫街咪表全恢复，当心 65 美元罚单",
+   "公校周四、周五停课；地铁周四按周日时刻表，游行上午关两个站"
+  ],
+  "slug": "thanksgiving-week-nyc-guide",
+  "summary": "感恩节这周，纽约哪些地方关门、哪些事要提前办？领事馆证件大厅从周四起连休四天，DMV、法院、邮局周四关门，公校连放两天，垃圾停收一天，地铁按周日时刻表。OpenAA 把这一周的变化整理成一篇指南：办事赶在周三前，周五停车别大意。",
+  "title": "感恩节这周办事指南：领事馆连休4天，这些事赶在周三前办",
+  "url": "https://openaa.com/news/thanksgiving-week-nyc-guide"
+ },
+ {
+  "date": "2026-11-18",
+  "image": "https://img.openaa.com/img/news/fake-cartier-heiress-nyc-party.webp",
+  "image_alt": "插画：名流派对门口，公关拿着宾客名单挡下未受邀的客人",
+  "points": [
+   "周一晚 SoHo 巧克力名店 MarieBelle 25 周年派对，她不在名单上被当场挡下，只领到一袋伴手礼",
+   "主办人原话：「没受邀就别来，这是规矩」",
+   "她被《纽约杂志》扒的料：虚构贵族血统混圈、出租不属于自己的公寓、慈善募款去向不明（她全盘否认）",
+   "她的说法：是受邀客人的「加一」同伴、没报备获批；事后威胁起诉报道的媒体"
+  ],
+  "slug": "fake-cartier-heiress-nyc-party",
+  "summary": "「假卡地亚继承人」Andrea Bartzen 周一晚现身 SoHo，想进巧克力名店 MarieBelle 的 25 周年派对，被主办方挡在门外，只领到一袋伴手礼。她被《纽约杂志》扒了哪些料？她自己的说法又是什么？点开看全文。",
+  "title": "「假卡地亚继承人」来纽约混派对，被当场挡在门外",
+  "url": "https://openaa.com/news/fake-cartier-heiress-nyc-party"
+ },
+ {
+  "date": "2026-11-14",
+  "image": "https://img.openaa.com/img/news/nyc-school-applications-2027.webp",
+  "image_alt": "纽约市公立学校教学楼入口实拍",
+  "points": [
+   "高中申请 12 月 4 日截止（现八年级），中学 12 月 11 日截止（现五年级）",
+   "幼儿园 12 月 9 日开放：2022 年出生的孩子，资优班同一份申请",
+   "3-K（2024 年出生）与 Pre-K（2023 年出生）2027 年 1 月 13 日开放",
+   "免费 2-K 明年扩到 1.2 万+名额：八大道第 20 学区、艾姆赫斯特第 24 学区新增"
+  ],
+  "slug": "nyc-school-applications-2027",
+  "summary": "纽约市公校 2027 年秋季入学申请分批进行中：高中 12 月 4 日截止、中学 12 月 11 日截止，幼儿园 12 月 9 日开放，3-K 和 Pre-K 明年 1 月 13 日开放；免费 2-K 明年扩围到超过 1.2 万个名额，八大道、艾姆赫斯特一带新增。各阶段的出生年份、放榜日期与申请方式，点开看全文时间表。",
+  "title": "纽约公校申请季来了：高中12月4日截止，幼儿园12月9日开放",
+  "url": "https://openaa.com/news/nyc-school-applications-2027"
+ },
+ {
+  "date": "2026-11-11",
+  "image": "https://img.openaa.com/img/news/ny-minimum-wage-2027-home-care.webp",
+  "image_alt": "家庭护理员与老人合影",
+  "points": [
+   "一般工种冻结：纽约市 $17、州内其他地区 $16，通胀涨幅被法律「刹车」条款暂停",
+   "家庭护理员照涨：$19.65 → $20（州内其他地区 $18.65 → $19）",
+   "餐馆小费工种现金工资不变：服务员 $11.35 加小费抵扣，不够 $17 老板补足",
+   "州长提出 3 月补涨到 $17.60，只是提案、还没通过"
+  ],
+  "slug": "ny-minimum-wage-2027-home-care",
+  "summary": "纽约州劳工厅公布 2027 年最低工资：一般工种 2027 年 1 月 1 日不涨，纽约市维持 $17；家庭护理员照涨，从 $19.65 涨到 $20。餐馆小费工种现金工资不变。州长另提出 3 月补涨的提案，尚待议会通过。",
+  "title": "2027年纽约最低工资：普通工种不涨，家庭护理员涨到$20",
+  "url": "https://openaa.com/news/ny-minimum-wage-2027-home-care"
+ },
+ {
+  "date": "2026-11-09",
+  "guide": {
+   "href": "/topics/ny-chinese-rentals/",
+   "label": "纽约华人租房指南：选区、看房到入住"
   },
-  {
-    "date": "2026-12-05",
-    "image": "https://img.openaa.com/img/news/march-for-liang-jiecai.webp",
-    "image_alt": "为梁杰才举行的跨桥游行海报：下一个受害者会是谁",
-    "slug": "march-for-liang-jiecai",
-    "summary": "恩平厨师梁杰才12月4日在医院去世，家人捐献了他的器官。今天下午1点，社区在卡德曼广场集结，跨过布鲁克林大桥到市政厅公园为他讨说法；布鲁克林和法拉盛都安排了免费巴士接送。",
-    "title": "梁杰才走了：今天下午1点，我们一起过桥——下一个受害者会是谁",
-    "url": "https://openaa.com/news/march-for-liang-jiecai"
+  "image": "https://img.openaa.com/img/news/crown-heights-1060-pacific-lottery.webp",
+  "image_alt": "Crown Heights 1060 Pacific Street 新楼效果图",
+  "points": [
+   "16 套：统舱 1 套 $975、一房 1 套 $1,017、两房 14 套 $1,169 起（按收入档）",
+   "家庭 1–5 人，收入要求 $39,875–$146,560，另有资产上限",
+   "布鲁克林第 8 社区居民占 20% 优先名额，市政雇员和退伍军人占 10%",
+   "11 月 18 日截止，网上申请或纸质申请均可"
+  ],
+  "slug": "crown-heights-1060-pacific-housing-lottery",
+  "summary": "布鲁克林 Crown Heights 新楼 1060 Pacific Street 开放住房抽签，16 套租金稳定公寓，统舱月租 $975 起。收入 $39,875–$146,560 的 1–5 口家庭可以申请，11 月 18 日截止，无申请费、无押金。户型租金、收入门槛和申请入口，OpenAA 已按 Housing Connect 官方页面整理成中文版。",
+  "title": "布鲁克林Crown Heights新楼抽签：16套租金$975起，11月18日截止",
+  "url": "https://openaa.com/news/crown-heights-1060-pacific-housing-lottery"
+ },
+ {
+  "date": "2026-11-08",
+  "image": "https://img.openaa.com/img/news/uscis-annual-asylum-fee-payment-guide.webp",
+  "image_alt": "皇后区 Jamaica 的 USCIS 申请支持中心",
+  "points": [
+   "年费 $105 按案件交、不按人头，也没有减免通道",
+   "USCIS 和移民法庭（EOIR）的案件缴费路径不同，别交错地方",
+   "收到缴费通知后要在 30 天内交，逾期可能被视为放弃申请",
+   "交完没截图也不怕：查 Pay.gov 确认邮件，或用 A 号加收据号在官网复查"
+  ],
+  "slug": "uscis-annual-asylum-fee-payment-guide",
+  "summary": "庇护案件每年要交一笔年费，现在是 $105（2026 年 10 月 1 日起，上一年度是 $102）。要不要交、交了没有，自己上网用 A 号和收据号就能查，不用干等通知。OpenAA 把官方查询入口、缴费步骤和最容易交错的地方整理成了中文教程。",
+  "title": "USCIS 庇护年费怎么查｜现在可以自己网上查询是否需要缴费｜华人中文教程",
+  "url": "https://openaa.com/news/uscis-annual-asylum-fee-payment-guide"
+ },
+ {
+  "date": "2026-11-07",
+  "guide": {
+   "href": "/topics/category/paperwork/",
+   "label": "更多纽约办事指南"
   },
-  {
-    "date": "2026-12-04",
-    "image": "https://img.openaa.com/img/news/levittown-mother-daughter-deaths.webp",
-    "image_alt": "长岛莱维敦住宅区航拍",
-    "slug": "levittown-mother-daughter-deaths",
-    "summary": "长岛莱维敦一对华裔母女感恩节次日被发现死于家中，10 岁的女儿就读当地小学；警方尚未公布死因、未对死亡性质定论，呼吁知情者提供线索。",
-    "title": "感恩节次日，长岛一对华裔母女被发现死于家中，死因仍待查",
-    "url": "https://openaa.com/news/levittown-mother-daughter-deaths"
+  "image": "https://img.openaa.com/img/news/ny-heap-heating-subsidy-guide.webp",
+  "image_alt": "纽约冬季住宅取暖示意",
+  "points": [
+   "基础补贴：燃油/煤油/丙烷 $990，木柴/颗粒/煤 $700，电/天然气 $400",
+   "低收入档再加 $61；家里有 60 岁以上老人、6 岁以下儿童或残障成员再加 $35",
+   "收入门槛（月毛收入）：一口之家 $3,563 以内，四口之家 $6,852 以内",
+   "紧急取暖补贴 2027 年 1 月 4 日另行开放"
+  ],
+  "slug": "ny-heap-heating-subsidy-guide",
+  "summary": "纽约州取暖补贴 HEAP 本季已经开放申请，烧油取暖的家庭基础补贴 $990，符合条件的最高可达 $1,086。先到先得、发完为止，没有固定截止日。纽约市居民网上走 ACCESS HRA 就能申请，不用跑窗口。",
+  "title": "纽约取暖补贴HEAP已开放申请：最高$1,086，先到先得，纽约市走ACCESS HRA",
+  "url": "https://openaa.com/news/ny-heap-heating-subsidy-guide"
+ },
+ {
+  "date": "2026-11-06",
+  "guide": {
+   "href": "/topics/idnyc-apply-guide/",
+   "label": "本站 IDNYC 办理指南"
   },
-  {
-    "date": "2026-12-03",
-    "image": "https://img.openaa.com/img/news/gilgo-beach-asian-doe-dna.webp",
-    "image_alt": "长岛吉尔戈海滩边的 Ocean Parkway",
-    "slug": "gilgo-beach-asian-doe-dna",
-    "summary": "吉尔戈海滩 11 名死者中唯一未确认身份的华人男子：检方三次走进华埠、法拉盛、八大道采集 DNA，以基因家谱为他寻亲。",
-    "title": "十五年了，他还没有名字——检方三次走进华社，为吉尔戈海滩的「亚裔无名死者」寻亲",
-    "url": "https://openaa.com/news/gilgo-beach-asian-doe-dna"
+  "image": "https://img.openaa.com/img/news/idnyc-application-guide.webp",
+  "image_alt": "纽约市民卡 IDNYC 示意",
+  "points": [
+   "材料记点：身份证明 3 点 + 住址证明 1 点，只收原件，不收复印件",
+   "10–13 岁要监护人陪同办理，14 岁起可自己办",
+   "预约名额每周五放出，官网有简体中文，也可打 311 用中文预约",
+   "有效期：16 岁以上 5 年，16 岁以下 2 年；补办 $10"
+  ],
+  "slug": "idnyc-application-guide",
+  "summary": "IDNYC 市民卡 10 岁以上的纽约居民都能办，不问移民身份，2026 年底前免费。它能当带照片的身份证明用，还能拿去开银行账户、办图书馆卡。OpenAA 把材料记点、原件要求和预约方法整理成了一篇完整攻略，办之前看一遍就够了。",
+  "title": "纽约市民卡申请攻略：不问移民身份、免费办，新移民材料和预约一步步讲清",
+  "url": "https://openaa.com/news/idnyc-application-guide"
+ },
+ {
+  "date": "2026-11-05",
+  "image": "https://img.openaa.com/img/news/brooklyn-sunset-park-58th-street-fire.webp",
+  "image_alt": "日落公园 58 街火灾报道图",
+  "points": [
+   "时间：11 月 5 日凌晨 1 点 39 分左右；地点：653 58th Street（六大道与七大道之间）",
+   "伤亡：6 人遇难，前后共 9 人受伤",
+   "现场发现锂电池，但 FDNY 尚未确认与起火有关",
+   "提醒：锂电池充电不要离人、不要在门口和楼道充电，取暖器远离床品衣物"
+  ],
+  "slug": "brooklyn-sunset-park-58th-street-fire",
+  "summary": "11 月 5 日凌晨，布鲁克林日落公园 58 街一栋住宅发生大火，6 名成年人遇难、多人受伤。消防局确认事发地址在六大道与七大道之间；现场发现锂电池，但起火原因官方尚未确认，仍在调查中。冬季取暖和充电设备密集使用，这场火灾也给周边住户提了个醒。",
+  "title": "布鲁克林日落公园58街凌晨大火：6人遇难、多人受伤，起因仍在调查",
+  "url": "https://openaa.com/news/brooklyn-sunset-park-58th-street-fire"
+ },
+ {
+  "date": "2026-11-03",
+  "guide": {
+   "href": "/topics/ny-chinese-rentals/",
+   "label": "纽约华人租房指南：选区、看房到入住"
   },
-  {
-    "date": "2026-12-03",
-    "image": "https://img.openaa.com/img/news/nyc-free-after-school.webp",
-    "image_alt": "日落公园 Pershing 中学（I.S. 220）校舍",
-    "slug": "nyc-free-after-school-compass-beacon",
-    "summary": "纽约免费课后班攻略：COMPASS、Beacon 怎么报，华策会在日落公园就有一个点，要什么文件、暑假项目什么时候申请，一篇讲清。",
-    "title": "孩子三点放学、你六点下班：纽约这些课后班免费，华策会在日落公园就有一个",
-    "url": "https://openaa.com/news/nyc-free-after-school-compass-beacon"
-  },
-  {
-    "date": "2026-12-03",
-    "image": "https://img.openaa.com/img/news/brooklyn-chef-liang-subway-attack.webp",
-    "image_alt": "事发地布鲁克林汉密尔顿堡公园道地铁站",
-    "points": [
-      "检方称他很可能被宣布脑死亡，截至发稿医院尚未正式宣布",
-      "12岁、17岁少年与16岁少女先后被捕，均被控谋杀未遂；市议员要求按仇恨犯罪调查，警方尚未定性",
-      "家属募款已超过50万美元；12月5日下午1点社区在卡德曼广场集会"
-    ],
-    "slug": "brooklyn-chef-liang-subway-attack",
-    "summary": "11月25日晚，42岁的恩平厨师梁杰才下班坐D线回家，在布鲁克林遭一群青少年围殴，颅骨骨折、瘫痪，生命垂危——他原定12月3日回国探亲，机票早就买好了。三名青少年先后被捕、均被控谋杀未遂，市议员要求按仇恨犯罪调查；社区周六集会，家属募款方式见原文。",
-    "title": "他买好了今天回国的机票——恩平厨师梁杰才在纽约地铁遇袭，生命垂危",
-    "url": "https://openaa.com/news/brooklyn-chef-liang-subway-attack"
-  },
-  {
-    "date": "2026-11-27",
-    "image": "https://img.openaa.com/img/news/macys-parade-moved-to-saturday.webp",
-    "image_alt": "梅西游行前夜，工作人员为巨型气球充气",
-    "points": [
-      "第 100 届梅西游行改到周六 11 月 28 日早上 8:30，NBC、Peacock 直播，下午 2 点重播",
-      "现场看建议早上 6 点到中央公园西道占位，先驱广场是转播区不要去挤",
-      "散场顺路逛市集：布莱恩特公园到晚上 8 点、联合广场到 9 点、中央车站室内市集到 7 点"
-    ],
-    "slug": "macys-parade-moved-to-saturday",
-    "summary": "第 100 届梅西感恩节大游行因东北风暴推迟到周六 11 月 28 日早上 8:30——这场办了一百年的游行，第一次因为天气改期。电视和现场怎么看、下午几点有重播，加上周六三大假日市集的营业时间，一篇看完。",
-    "title": "梅西大游行百年头一回躲风暴，改到这周六早上",
-    "url": "https://openaa.com/news/macys-parade-moved-to-saturday"
-  },
-  {
-    "date": "2026-11-26",
-    "image": "https://img.openaa.com/img/news/thanksgiving-thank-you-letter.webp",
-    "image_alt": "华人家庭在感恩节餐桌前手牵手感恩",
-    "points": [
-      "谢谢每一位在 OpenAA 找工作、发招聘、贴房源、分享生活经验的用户",
-      "这一年 OpenAA 上线了新闻，做了 DMV 中文题库、生活工具和每日英语",
-      "招聘、房屋、二手、本地服务这四件事，接下来一件一件做扎实"
-    ],
-    "slug": "thanksgiving-thank-you-letter",
-    "summary": "感恩节这天，OpenAA 写了一封信给每一位用户：谢谢你发出的每一条招聘、房源和分享。这个平台没有什么高深的东西，就是靠大家一条一条把信息发出来，才慢慢有了今天的样子。",
-    "title": "感恩节，OpenAA 想对你说声谢谢",
-    "url": "https://openaa.com/news/thanksgiving-thank-you-letter"
-  },
-  {
-    "date": "2026-11-26",
-    "image": "https://img.openaa.com/img/news/snap-work-requirements-ny.webp",
-    "image_alt": "社会服务局工作人员向申请人发放 EBT 卡",
-    "points": [
-      "年龄上限从 54 岁抬到 64 岁，家里孩子门槛从 18 岁降到 14 岁，退伍军人等自动豁免取消",
-      "每月工作、培训或义工满 80 小时才达标，不达标三年里只能领三个月",
-      "今年 10 月新周期刚开始，10 到 12 月不达标的人明年 1 月停发",
-      "豁免要自己向办公室报告；停发后做满一个月 80 小时可以恢复"
-    ],
-    "slug": "snap-work-requirements-ny",
-    "summary": "纽约领粮食券的规则今年悄悄变了：年龄上限抬到 64 岁，孩子门槛降到 14 岁，退伍军人等自动豁免取消。每月做不满 80 小时，三年里只能领三个月——10 月新周期刚开始，年底前不达标的人明年 1 月就会停发。谁受影响、怎么达标、豁免怎么报，OpenAA 整理了一篇完整的。",
-    "title": "粮食券新规已在执行：64岁以下每月做不满80小时，只能领三个月",
-    "url": "https://openaa.com/news/snap-work-requirements-ny"
-  },
-  {
-    "date": "2026-11-23",
-    "image": "https://img.openaa.com/img/news/thanksgiving-week-nyc-guide.webp",
-    "image_alt": "梅西感恩节游行上的雪宝大气球飘过曼哈顿街头，街道两旁挤满围观人群",
-    "points": [
-      "领事馆证件大厅周四、周五暂停办公，连周末共 4 天办不了护照和签证，下周一才恢复",
-      "DMV、法院、邮局周四关门；周五陆续恢复，开门时间各处不一，先查再去",
-      "周四不收垃圾、扫街暂停、咪表免费；周五扫街咪表全恢复，当心 65 美元罚单",
-      "公校周四、周五停课；地铁周四按周日时刻表，游行上午关两个站"
-    ],
-    "slug": "thanksgiving-week-nyc-guide",
-    "summary": "感恩节这周，纽约哪些地方关门、哪些事要提前办？领事馆证件大厅从周四起连休四天，DMV、法院、邮局周四关门，公校连放两天，垃圾停收一天，地铁按周日时刻表。OpenAA 把这一周的变化整理成一篇指南：办事赶在周三前，周五停车别大意。",
-    "title": "感恩节这周办事指南：领事馆连休4天，这些事赶在周三前办",
-    "url": "https://openaa.com/news/thanksgiving-week-nyc-guide"
-  },
-  {
-    "date": "2026-11-18",
-    "image": "https://img.openaa.com/img/news/fake-cartier-heiress-nyc-party.webp",
-    "image_alt": "插画：名流派对门口，公关拿着宾客名单挡下未受邀的客人",
-    "points": [
-      "周一晚 SoHo 巧克力名店 MarieBelle 25 周年派对，她不在名单上被当场挡下，只领到一袋伴手礼",
-      "主办人原话：「没受邀就别来，这是规矩」",
-      "她被《纽约杂志》扒的料：虚构贵族血统混圈、出租不属于自己的公寓、慈善募款去向不明（她全盘否认）",
-      "她的说法：是受邀客人的「加一」同伴、没报备获批；事后威胁起诉报道的媒体"
-    ],
-    "slug": "fake-cartier-heiress-nyc-party",
-    "summary": "「假卡地亚继承人」Andrea Bartzen 周一晚现身 SoHo，想进巧克力名店 MarieBelle 的 25 周年派对，被主办方挡在门外，只领到一袋伴手礼。她被《纽约杂志》扒了哪些料？她自己的说法又是什么？点开看全文。",
-    "title": "「假卡地亚继承人」来纽约混派对，被当场挡在门外",
-    "url": "https://openaa.com/news/fake-cartier-heiress-nyc-party"
-  },
-  {
-    "date": "2026-11-14",
-    "image": "https://img.openaa.com/img/news/nyc-school-applications-2027.webp",
-    "image_alt": "纽约市公立学校教学楼入口实拍",
-    "points": [
-      "高中申请 12 月 4 日截止（现八年级），中学 12 月 11 日截止（现五年级）",
-      "幼儿园 12 月 9 日开放：2022 年出生的孩子，资优班同一份申请",
-      "3-K（2024 年出生）与 Pre-K（2023 年出生）2027 年 1 月 13 日开放",
-      "免费 2-K 明年扩到 1.2 万+名额：八大道第 20 学区、艾姆赫斯特第 24 学区新增"
-    ],
-    "slug": "nyc-school-applications-2027",
-    "summary": "纽约市公校 2027 年秋季入学申请分批进行中：高中 12 月 4 日截止、中学 12 月 11 日截止，幼儿园 12 月 9 日开放，3-K 和 Pre-K 明年 1 月 13 日开放；免费 2-K 明年扩围到超过 1.2 万个名额，八大道、艾姆赫斯特一带新增。各阶段的出生年份、放榜日期与申请方式，点开看全文时间表。",
-    "title": "纽约公校申请季来了：高中12月4日截止，幼儿园12月9日开放",
-    "url": "https://openaa.com/news/nyc-school-applications-2027"
-  },
-  {
-    "date": "2026-11-11",
-    "image": "https://img.openaa.com/img/news/ny-minimum-wage-2027-home-care.webp",
-    "image_alt": "家庭护理员与老人合影",
-    "points": [
-      "一般工种冻结：纽约市 $17、州内其他地区 $16，通胀涨幅被法律「刹车」条款暂停",
-      "家庭护理员照涨：$19.65 → $20（州内其他地区 $18.65 → $19）",
-      "餐馆小费工种现金工资不变：服务员 $11.35 加小费抵扣，不够 $17 老板补足",
-      "州长提出 3 月补涨到 $17.60，只是提案、还没通过"
-    ],
-    "slug": "ny-minimum-wage-2027-home-care",
-    "summary": "纽约州劳工厅公布 2027 年最低工资：一般工种 2027 年 1 月 1 日不涨，纽约市维持 $17；家庭护理员照涨，从 $19.65 涨到 $20。餐馆小费工种现金工资不变。州长另提出 3 月补涨的提案，尚待议会通过。",
-    "title": "2027年纽约最低工资：普通工种不涨，家庭护理员涨到$20",
-    "url": "https://openaa.com/news/ny-minimum-wage-2027-home-care"
-  },
-  {
-    "date": "2026-11-09",
-    "guide": {
-      "href": "/topics/ny-chinese-rentals/",
-      "label": "纽约华人租房指南：选区、看房到入住"
-    },
-    "image": "https://img.openaa.com/img/news/crown-heights-1060-pacific-lottery.webp",
-    "image_alt": "Crown Heights 1060 Pacific Street 新楼效果图",
-    "points": [
-      "16 套：统舱 1 套 $975、一房 1 套 $1,017、两房 14 套 $1,169 起（按收入档）",
-      "家庭 1–5 人，收入要求 $39,875–$146,560，另有资产上限",
-      "布鲁克林第 8 社区居民占 20% 优先名额，市政雇员和退伍军人占 10%",
-      "11 月 18 日截止，网上申请或纸质申请均可"
-    ],
-    "slug": "crown-heights-1060-pacific-housing-lottery",
-    "summary": "布鲁克林 Crown Heights 新楼 1060 Pacific Street 开放住房抽签，16 套租金稳定公寓，统舱月租 $975 起。收入 $39,875–$146,560 的 1–5 口家庭可以申请，11 月 18 日截止，无申请费、无押金。户型租金、收入门槛和申请入口，OpenAA 已按 Housing Connect 官方页面整理成中文版。",
-    "title": "布鲁克林Crown Heights新楼抽签：16套租金$975起，11月18日截止",
-    "url": "https://openaa.com/news/crown-heights-1060-pacific-housing-lottery"
-  },
-  {
-    "date": "2026-11-08",
-    "image": "https://img.openaa.com/img/news/uscis-annual-asylum-fee-payment-guide.webp",
-    "image_alt": "皇后区 Jamaica 的 USCIS 申请支持中心",
-    "points": [
-      "年费 $105 按案件交、不按人头，也没有减免通道",
-      "USCIS 和移民法庭（EOIR）的案件缴费路径不同，别交错地方",
-      "收到缴费通知后要在 30 天内交，逾期可能被视为放弃申请",
-      "交完没截图也不怕：查 Pay.gov 确认邮件，或用 A 号加收据号在官网复查"
-    ],
-    "slug": "uscis-annual-asylum-fee-payment-guide",
-    "summary": "庇护案件每年要交一笔年费，现在是 $105（2026 年 10 月 1 日起，上一年度是 $102）。要不要交、交了没有，自己上网用 A 号和收据号就能查，不用干等通知。OpenAA 把官方查询入口、缴费步骤和最容易交错的地方整理成了中文教程。",
-    "title": "USCIS 庇护年费怎么查｜现在可以自己网上查询是否需要缴费｜华人中文教程",
-    "url": "https://openaa.com/news/uscis-annual-asylum-fee-payment-guide"
-  },
-  {
-    "date": "2026-11-07",
-    "guide": {
-      "href": "/topics/category/paperwork/",
-      "label": "更多纽约办事指南"
-    },
-    "image": "https://img.openaa.com/img/news/ny-heap-heating-subsidy-guide.webp",
-    "image_alt": "纽约冬季住宅取暖示意",
-    "points": [
-      "基础补贴：燃油/煤油/丙烷 $990，木柴/颗粒/煤 $700，电/天然气 $400",
-      "低收入档再加 $61；家里有 60 岁以上老人、6 岁以下儿童或残障成员再加 $35",
-      "收入门槛（月毛收入）：一口之家 $3,563 以内，四口之家 $6,852 以内",
-      "紧急取暖补贴 2027 年 1 月 4 日另行开放"
-    ],
-    "slug": "ny-heap-heating-subsidy-guide",
-    "summary": "纽约州取暖补贴 HEAP 本季已经开放申请，烧油取暖的家庭基础补贴 $990，符合条件的最高可达 $1,086。先到先得、发完为止，没有固定截止日。纽约市居民网上走 ACCESS HRA 就能申请，不用跑窗口。",
-    "title": "纽约取暖补贴HEAP已开放申请：最高$1,086，先到先得，纽约市走ACCESS HRA",
-    "url": "https://openaa.com/news/ny-heap-heating-subsidy-guide"
-  },
-  {
-    "date": "2026-11-06",
-    "guide": {
-      "href": "/topics/idnyc-apply-guide/",
-      "label": "本站 IDNYC 办理指南"
-    },
-    "image": "https://img.openaa.com/img/news/idnyc-application-guide.webp",
-    "image_alt": "纽约市民卡 IDNYC 示意",
-    "points": [
-      "材料记点：身份证明 3 点 + 住址证明 1 点，只收原件，不收复印件",
-      "10–13 岁要监护人陪同办理，14 岁起可自己办",
-      "预约名额每周五放出，官网有简体中文，也可打 311 用中文预约",
-      "有效期：16 岁以上 5 年，16 岁以下 2 年；补办 $10"
-    ],
-    "slug": "idnyc-application-guide",
-    "summary": "IDNYC 市民卡 10 岁以上的纽约居民都能办，不问移民身份，2026 年底前免费。它能当带照片的身份证明用，还能拿去开银行账户、办图书馆卡。OpenAA 把材料记点、原件要求和预约方法整理成了一篇完整攻略，办之前看一遍就够了。",
-    "title": "纽约市民卡申请攻略：不问移民身份、免费办，新移民材料和预约一步步讲清",
-    "url": "https://openaa.com/news/idnyc-application-guide"
-  },
-  {
-    "date": "2026-11-05",
-    "image": "https://img.openaa.com/img/news/brooklyn-sunset-park-58th-street-fire.webp",
-    "image_alt": "日落公园 58 街火灾报道图",
-    "points": [
-      "时间：11 月 5 日凌晨 1 点 39 分左右；地点：653 58th Street（六大道与七大道之间）",
-      "伤亡：6 人遇难，前后共 9 人受伤",
-      "现场发现锂电池，但 FDNY 尚未确认与起火有关",
-      "提醒：锂电池充电不要离人、不要在门口和楼道充电，取暖器远离床品衣物"
-    ],
-    "slug": "brooklyn-sunset-park-58th-street-fire",
-    "summary": "11 月 5 日凌晨，布鲁克林日落公园 58 街一栋住宅发生大火，6 名成年人遇难、多人受伤。消防局确认事发地址在六大道与七大道之间；现场发现锂电池，但起火原因官方尚未确认，仍在调查中。冬季取暖和充电设备密集使用，这场火灾也给周边住户提了个醒。",
-    "title": "布鲁克林日落公园58街凌晨大火：6人遇难、多人受伤，起因仍在调查",
-    "url": "https://openaa.com/news/brooklyn-sunset-park-58th-street-fire"
-  },
-  {
-    "date": "2026-11-03",
-    "guide": {
-      "href": "/topics/ny-chinese-rentals/",
-      "label": "纽约华人租房指南：选区、看房到入住"
-    },
-    "image": "https://img.openaa.com/img/news/kingsland-commons-brooklyn-housing-lottery.webp",
-    "image_alt": "Kingsland Commons 大楼效果图",
-    "points": [
-      "户型：一房 98 套、两房 77 套、三房 40 套、统舱 2 套",
-      "租金包含暖气、空调和热水；大楼没有停车位",
-      "布鲁克林第 1 社区居民占 20% 优先名额",
-      "11 月 25 日截止，在 Housing Connect 网上申请"
-    ],
-    "slug": "kingsland-commons-brooklyn-housing-lottery",
-    "summary": "布鲁克林威廉斯堡 Kingsland Commons 开放可负担住房抽签，共 217 套，一房月租 $751 起。收入 $29,418–$168,320 的 1–7 口家庭可以申请，11 月 25 日截止。租金包含暖气、空调和热水，户型和收入对照表 OpenAA 已按官方页面整理好。",
-    "title": "布鲁克林威廉斯堡住房抽签 Kingsland Commons：217套，一房$751起",
-    "url": "https://openaa.com/news/kingsland-commons-brooklyn-housing-lottery"
-  }
+  "image": "https://img.openaa.com/img/news/kingsland-commons-brooklyn-housing-lottery.webp",
+  "image_alt": "Kingsland Commons 大楼效果图",
+  "points": [
+   "户型：一房 98 套、两房 77 套、三房 40 套、统舱 2 套",
+   "租金包含暖气、空调和热水；大楼没有停车位",
+   "布鲁克林第 1 社区居民占 20% 优先名额",
+   "11 月 25 日截止，在 Housing Connect 网上申请"
+  ],
+  "slug": "kingsland-commons-brooklyn-housing-lottery",
+  "summary": "布鲁克林威廉斯堡 Kingsland Commons 开放可负担住房抽签，共 217 套，一房月租 $751 起。收入 $29,418–$168,320 的 1–7 口家庭可以申请，11 月 25 日截止。租金包含暖气、空调和热水，户型和收入对照表 OpenAA 已按官方页面整理好。",
+  "title": "布鲁克林威廉斯堡住房抽签 Kingsland Commons：217套，一房$751起",
+  "url": "https://openaa.com/news/kingsland-commons-brooklyn-housing-lottery"
+ }
 ]
